@@ -1,3 +1,20 @@
+# 3.0.0-alpha.03 (Oct 28, 2022)
+
+## Changelog
+
+This Nami Flutter release utilizes the following native iOS and Android SDKs.
+
+- Apple SDK v3.0.0-rc.05 - [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Early-Access-Releases#v300-rc05-oct-25-2022)
+- Android SDK v3.0.0-alpha.10 - [Release Notes](https://github.com/namiml/nami-android/wiki/Nami-SDK-Early-Access-Releases#v300-alpha10-october-25-2022)
+
+### Bugfixes
+
+- Resolve `dart analyze` warnings
+
+### Maintenance
+
+- Improve project CI/CD workflow
+
 # 3.0.0-alpha.02 (Oct 18, 2022)
 
 ## Changelog
