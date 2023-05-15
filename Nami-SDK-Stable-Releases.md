@@ -1,15 +1,8 @@
-# v1.0.0 (Apr 2, 2022)
+# v3.0.9 (May 15, 2023)
 
 ## Changelog
 
-Updates Nami Flutter to the latest iOS and Android releases.
+Updates Nami Flutter to the 3.0.9 native Apple and Android SDKs
 
-- Apple SDK v2.9.3 - [Release Notes](https://github.com/namiml/nami-apple/releases/tag/2.9.3)
-- Android SDK v2.0.0 - [Release Notes](https://github.com/namiml/nami-android/wiki/Nami-SDK-Releases#v200-march-4-2022)
-
-### New Features
-
-- Create paywalls in multiple languages
-- Improved support for upgrades and downgrades on Android
-- One-time purchase support on iOS and Android
-- and much more!  See iOS and Android release notes for more details
+- Apple SDK v3.0.9 - [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Releases)
+- Android SDK v3.0.9 - [Release Notes](https://github.com/namiml/nami-android/wiki/Nami-SDK-Releases)
