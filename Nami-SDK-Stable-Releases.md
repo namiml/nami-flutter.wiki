@@ -2,6 +2,9 @@
 
 # Changelog
 
+## Bug Fixes
+- Update sample app with additional improvements for `NamiPaywallManager.buySkuComplete`
+
 ## Enhancements
 - Support the following methods in NamiCustomerManager
 
@@ -9,10 +12,6 @@
   - getCustomerAttribute
   - clearCustomerAttribute
   - clearAllCustomerAttributes
-
-## Bug Fixes
-- Update sample app with additional improvements for `NamiPaywallManager.buySkuComplete`
-
 
 # 3.1.0 (Nov 6, 2023)
 
