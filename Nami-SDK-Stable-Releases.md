@@ -16,7 +16,7 @@
 
 # 3.1.0 (Nov 6, 2023)
 
-#Changelog
+# Changelog
 
 - Update bridge to support Apple SDk 3.1.17 and Android SDK 3.1.17
 
