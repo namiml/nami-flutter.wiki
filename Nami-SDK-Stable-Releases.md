@@ -1,7 +1,3 @@
-
-
-
-
 # 3.1.1 (Nov 8, 2023)
 
 # Changelog
@@ -13,6 +9,10 @@
   - getCustomerAttribute
   - clearCustomerAttribute
   - clearAllCustomerAttributes
+
+## Bug Fixes
+- Update sample app with additional improvements for `NamiPaywallManager.buySkuComplete`
+
 
 # 3.1.0 (Nov 6, 2023)
 
