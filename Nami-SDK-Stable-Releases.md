@@ -1,9 +1,6 @@
 # 3.2.2 (Aug 19, 2024)
 
-## Breaking Changes
-
 - Android: Bumped Android compile sdk to 34
-- Android: Bumped Kotlin dependency to 1.8.20
 
 ## Enhancements
 - Support new analytics events including for video metadata
